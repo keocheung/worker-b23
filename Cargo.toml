@@ -1,0 +1,12 @@
+[package]
+name = "b23"
+version = "0.1.0"
+edition = "2021"
+authors = ["Keo Cheung <keocheung@outlook.com>"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+worker = "0.8"
+url = "2.5.8"
